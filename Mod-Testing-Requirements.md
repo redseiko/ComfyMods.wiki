@@ -15,7 +15,10 @@ When the instance (chunk) owner changes to someone without the mod, does the pla
 Does this mod affect new or existing buildings?
 > Can this mod change attributes of warded buildings?<br>
 Can this mod change attributes of warded buildings not owned by the player?<br>
-Can this mod modify warded terrain?
+Can this mod modify warded terrain?<br>
+Is any new building material visible to vanilla players?<br>
+Are any new building objects (doors, hinges) interactable by vanilla players?
 
 Does this mod affect wards?
->Does this mod overwrite any ward effects?
+>Does this mod overwrite any ward effects?<br>
+Does this mod change ward attributes?<br>
