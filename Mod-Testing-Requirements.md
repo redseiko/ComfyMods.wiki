@@ -1,20 +1,18 @@
 Any mod that is being tested for use on Comfy will have to pass minimal testing standards. These standards will be the same for both newly created mods or bringing in an existing mod to the Comfy community.
 
-Does this mod impact player interaction with the world?
+Does this mod have the ability to crash the server?
+> In what capacity? <br>
+How to mitigate disaster (This will likely mean code changes. If you did not create the mod, you may need to take ownership of the changes) <br>
+Did Red make it?
+
+Does this mod impact player interaction with the world or other players?
 > Can players without the mod see the placed item? <br>
 Can players without the mod interact with the object? <br>
-When a 
+When a player looks at the object, does it change any of its attributes?
 When the instance (chunk) owner changes to someone without the mod, does the placed item disappear/pop out/cause errors? <br>
-When the instance (chunk) owner changes to someone without the mod, does the placed item's health reset? <br>
+When the instance (chunk) owner changes to someone without the mod, does the placed item's health reset?
 
-Does this mod impact player interaction with other players?
->
-
-
-Does this mod affect new building?
->
-
-Does this mod affect existing building?
+Does this mod affect new or existing buildings?
 >
 
 Does this mod affect wards?
