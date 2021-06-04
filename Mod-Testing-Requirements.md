@@ -22,3 +22,8 @@ Are any new building objects (doors, hinges) interactable by vanilla players?
 Does this mod affect wards?
 >Does this mod overwrite any ward effects?<br>
 Does this mod change ward attributes?<br>
+
+Does this mod affect chat?
+>Does this mod enable additional chat commands or code?
+Does this mod change how pings appear?
+Does the mod implement a local or global change?
