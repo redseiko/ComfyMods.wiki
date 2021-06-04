@@ -24,6 +24,6 @@ Does this mod affect wards?
 Does this mod change ward attributes?<br>
 
 Does this mod affect chat?
->Does this mod enable additional chat commands or code?
-Does this mod change how pings appear?
+>Does this mod enable additional chat commands or code?<br>
+Does this mod change how pings appear?<br>
 Does the mod implement a local or global change?
